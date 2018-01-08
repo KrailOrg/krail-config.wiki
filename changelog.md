@@ -1,0 +1,62 @@
+
+# Change Log for krail-config
+
+
+# [0.10.0.0](https://github.com/davidsowerby/krail-config/tree/) (2018-01-08)
+
+## Summary
+
+- Updated config-api dependency, which brings in revised EventBus.  Kaytee build brought up to date
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated config-api dependency, which brings in revised EventBus.  Kaytee build brought up to date
+
+
+---
+---
+
+# [0.9.1.0](https://github.com/davidsowerby/krail-config/tree/0.9.1.0) (2017-10-18)
+
+## Summary
+
+- Updated dependencies
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated dependencies
+
+
+---
+---
+
+# [0.9.0.0.3ec3948](https://github.com/davidsowerby/krail-config/tree/0.9.0.0.3ec3948) (2017-08-22)
+
+## Summary
+
+- Initial extract from Krail core
+- Initial commit
+
+
+## Issues closed
+   None
+
+## Detail
+
+Initial extract from Krail core
+
+
+---
+
+Initial commit
+
+---
+---
