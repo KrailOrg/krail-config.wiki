@@ -2,7 +2,31 @@
 # Change Log for krail-config
 
 
-# [0.10.0.0](https://github.com/davidsowerby/krail-config/tree/) (2018-01-08)
+# [0.10.4.0](https://github.com/davidsowerby/krail-config/tree/) (2018-01-09)
+
+## Summary
+
+- Amended version number
+- Removed unnecessary dependencies from build.gradle
+
+
+## Issues closed
+   None
+
+## Detail
+
+Amended version number
+
+
+---
+
+Removed unnecessary dependencies from build.gradle
+
+
+---
+---
+
+# [0.10.0.0](https://github.com/davidsowerby/krail-config/tree/0.10.0.0) (2018-01-08)
 
 ## Summary
 
