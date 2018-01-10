@@ -2,7 +2,25 @@
 # Change Log for krail-config
 
 
-# [0.10.4.0](https://github.com/davidsowerby/krail-config/tree/) (2018-01-09)
+# [0.10.5.0](https://github.com/davidsowerby/krail-config/tree/) (2018-01-10)
+
+## Summary
+
+- Revised AbstractService uses MessageBus.  Updated Gradle wrapper
+
+
+## Issues closed
+   None
+
+## Detail
+
+Revised AbstractService uses MessageBus.  Updated Gradle wrapper
+
+
+---
+---
+
+# [0.10.4.0](https://github.com/davidsowerby/krail-config/tree/0.10.4.0) (2018-01-09)
 
 ## Summary
 
