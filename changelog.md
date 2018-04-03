@@ -2,7 +2,31 @@
 # Change Log for krail-config
 
 
-# [0.10.5.0](https://github.com/davidsowerby/krail-config/tree/) (2018-01-10)
+# [0.10.7.0](https://github.com/davidsowerby/krail-config/tree/) (2018-04-03)
+
+## Summary
+
+- DefaultApplicationConfigurationService made Serializable
+- ApplicationConfiguration made Serializable
+
+
+## Issues closed
+   None
+
+## Detail
+
+DefaultApplicationConfigurationService made Serializable
+
+
+---
+
+ApplicationConfiguration made Serializable
+
+
+---
+---
+
+# [0.10.5.0](https://github.com/davidsowerby/krail-config/tree/0.10.5.0) (2018-01-10)
 
 ## Summary
 
