@@ -2,7 +2,25 @@
 # Change Log for krail-config
 
 
-# [0.10.9.0](https://github.com/davidsowerby/krail-config/tree/) (2018-04-17)
+# [0.11.0.0](https://github.com/davidsowerby/krail-config/tree/) (2018-05-01)
+
+## Summary
+
+- Switched to using underlying CombinedConfiguration to enable Serializable.  addProperty and getProperty throw UnsupportedOperationException
+
+
+## Issues closed
+   None
+
+## Detail
+
+Switched to using underlying CombinedConfiguration to enable Serializable.  addProperty and getProperty throw UnsupportedOperationException
+
+
+---
+---
+
+# [0.10.9.0](https://github.com/davidsowerby/krail-config/tree/0.10.9.0) (2018-04-17)
 
 ## Summary
 
