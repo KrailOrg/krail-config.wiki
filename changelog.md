@@ -2,7 +2,29 @@
 # Change Log for krail-config
 
 
-# [0.11.0.0](https://github.com/davidsowerby/krail-config/tree/) (2018-05-01)
+# [0.12.0.0](https://github.com/davidsowerby/krail-config/tree/) (2018-05-10)
+
+## Summary
+
+- Fix [1](https://github.com/KrailOrg/krail-config/issues/1) Re-implemented using Apache Commons Configuration v2
+
+
+## Issues closed
+
+### Tasks
+- [1](https://github.com/KrailOrg/krail-config/issues/1) Commons configuration 2.1.1
+ 
+
+
+## Detail
+
+Fix [1](https://github.com/KrailOrg/krail-config/issues/1) Re-implemented using Apache Commons Configuration v2
+
+
+---
+---
+
+# [0.11.0.0](https://github.com/davidsowerby/krail-config/tree/0.11.0.0) (2018-05-01)
 
 ## Summary
 
