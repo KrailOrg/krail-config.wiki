@@ -2,7 +2,29 @@
 # Change Log for krail-config
 
 
-# [0.12.1.0](https://github.com/davidsowerby/krail-config/tree/) (2018-05-12)
+# [0.12.2.0](https://github.com/davidsowerby/krail-config/tree/) (2018-05-31)
+
+## Summary
+
+- Fix [5](https://github.com/KrailOrg/krail-config/issues/5) getPropertyValue with default value calls the correct base method from Commons Configuration
+
+
+## Issues closed
+
+### Fixes
+- [5](https://github.com/KrailOrg/krail-config/issues/5) getPropertyValue(propertyName, default) throws exception, should return default
+ 
+
+
+## Detail
+
+Fix [5](https://github.com/KrailOrg/krail-config/issues/5) getPropertyValue with default value calls the correct base method from Commons Configuration
+
+
+---
+---
+
+# [0.12.1.0](https://github.com/davidsowerby/krail-config/tree/0.12.1.0) (2018-05-12)
 
 ## Summary
 
@@ -175,24 +197,6 @@ Removed unnecessary dependencies from build.gradle
 ## Detail
 
 Updated config-api dependency, which brings in revised EventBus.  Kaytee build brought up to date
-
-
----
----
-
-# [0.9.1.0](https://github.com/davidsowerby/krail-config/tree/0.9.1.0) (2017-10-18)
-
-## Summary
-
-- Updated dependencies
-
-
-## Issues closed
-   None
-
-## Detail
-
-Updated dependencies
 
 
 ---
